@@ -1,6 +1,6 @@
 ---
 name: mr-creation
-version: 1.5.1
+version: 1.6.1
 description: Draft a concise, evidence-based merge request description with a conventional-commit title, ticket, blast radius, key changes, and visual evidence when relevant. Use when the user asks for an MR template or description, or asks to open or create an MR.
 ---
 
